@@ -39,18 +39,3 @@
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 
 </div>
-
-## 🕹️ Contribution graph
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vaaroncarrasco/vaaroncarrasco/output/pacman-dark.svg" />
-    <img src="https://raw.githubusercontent.com/vaaroncarrasco/vaaroncarrasco/output/pacman.svg" alt="Pac-Man eating the contribution graph" />
-  </picture>
-</div>
-
-<br />
-
-<div align="center">
-  <sub><a href="https://aaroncarras.co">aaroncarras.co</a> · <a href="mailto:hello@aaroncarras.co">hello@aaroncarras.co</a></sub>
-</div>
